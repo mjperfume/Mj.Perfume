@@ -1,0 +1,1106 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MJ Perfume &amp; Attar — Complete Storefront &amp; Admin</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B45309',
+        'light-primary': '#045D3B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#067A4E',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#9B4500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBCA',
+        'light-on-secondary-container': '#532200',
+        'light-tertiary': '#401B1B',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5A302F',
+        'light-on-tertiary-container': '#FFDAD8',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#0F1D17',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E0EBE5',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F8F6',
+        'light-surface-container': '#EBF2EE',
+        'light-surface-container-high': '#E0EBE5',
+        'light-surface-container-highest': '#D5E3DC',
+        'light-on-surface': '#0F1D17',
+        'light-surface-variant': '#DDE8E2',
+        'light-on-surface-variant': '#374941',
+        'light-outline': '#657870',
+        'light-outline-variant': '#C4D4CC',
+        'light-inverse-surface': '#1B2E26',
+        'light-inverse-on-surface': '#F4F8F6',
+        'light-inverse-primary': '#A5D0B9',
+        'dark-primary': '#A5D0B9',
+        'dark-on-primary': '#0E3727',
+        'dark-primary-container': '#1B4332',
+        'dark-on-primary-container': '#C1ECD4',
+        'dark-secondary': '#FFB68E',
+        'dark-on-secondary': '#532200',
+        'dark-secondary-container': '#AB4C00',
+        'dark-on-secondary-container': '#FFE2D5',
+        'dark-tertiary': '#F5B7B4',
+        'dark-on-tertiary': '#4C2524',
+        'dark-tertiary-container': '#5A302F',
+        'dark-on-tertiary-container': '#FFDAD8',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121412',
+        'dark-on-background': '#E2E3E0',
+        'dark-surface': '#121412',
+        'dark-surface-dim': '#121412',
+        'dark-surface-bright': '#383A38',
+        'dark-surface-container-lowest': '#0C0F0D',
+        'dark-surface-container-low': '#1A1C1A',
+        'dark-surface-container': '#1E201E',
+        'dark-surface-container-high': '#282A29',
+        'dark-surface-container-highest': '#333533',
+        'dark-on-surface': '#E2E3E0',
+        'dark-surface-variant': '#414844',
+        'dark-on-surface-variant': '#C1C8C2',
+        'dark-outline': '#8B938D',
+        'dark-outline-variant': '#414844',
+        'dark-inverse-surface': '#E2E3E0',
+        'dark-inverse-on-surface': '#2F312F',
+        'dark-inverse-primary': '#3F6653',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '0px',
+        'DEFAULT': '0px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Cormorant Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '700' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Lato:wght@400;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"/>
+<style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+<style>@media(max-width:700px){body{overflow-x:hidden}.max-w-\[1280px\]{max-width:100%}header .max-w-\[1280px\]{padding-left:14px;padding-right:14px}main .px-6{padding-left:14px;padding-right:14px}#view-admin table{min-width:720px}#view-admin .overflow-x-auto{overflow-x:auto}.grid{min-width:0}button,a,input,select,textarea{max-width:100%}}</style><style>#mj-ai-team .mj-agent{min-height:116px;transition:background .15s ease}#mj-ai-team textarea,#mj-ai-team input{border-radius:0}#mj-ai-run:disabled{opacity:.6;cursor:wait}</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+<div class="min-h-[1024px] flex flex-col bg-light-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<!-- Top Social & Customer Service Bar -->
+<div class="bg-light-primary text-light-on-primary border-b border-light-outline-variant">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-4">
+<span class="font-body text-label-md" data-design-text-token="label-md">Complimentary pan-India shipping above ₹1,499 • 24/7 Customer Service</span>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-1.5 font-body text-label-md text-light-on-primary hover:underline" href="https://wa.me/918940116947" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">chat</span>
+<span>WhatsApp</span>
+</a>
+<a class="inline-flex items-center gap-1.5 font-body text-label-md text-light-on-primary hover:underline" href="https://instagram.com/MJPERFUMES" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">photo_camera</span>
+<span>Instagram</span>
+</a>
+<a class="inline-flex items-center gap-1.5 font-body text-label-md text-light-on-primary hover:underline" href="https://facebook.com" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">public</span>
+<span>Facebook</span>
+</a>
+</div>
+</div>
+</div>
+<!-- Unified Header -->
+<header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 py-4 grid grid-cols-12 items-center gap-4">
+<button class="col-span-6 lg:col-span-3 flex items-center gap-3 text-left" onclick="switchView('atelier')" type="button">
+<img alt="MJ Perfume and Attar Crest" class="w-12 h-12 object-cover border border-light-outline-variant" src="https://lh3.googleusercontent.com/aida/ALJJyrAwEGtYWmx_cpRjKXW7l2qm29w6ERi63EewJWXOzTL6CDldqnNA0H-tUygjLe29go8L1l_y590c6xlAI7waH_8dpv3y0MAMMnop8v5HbXldzGi7erK4jAqn5NFSVOErDnnmQeqAHzdrxKWbIHur7P5Es-JgoaTaZsO4zHuPJxFUJwKNU0ddYbCGdss698kDtGVGmHka2n-3EI6X9N_NIe1k0FIpq2Pqly5S9Dfwouzz-TPst_54"/>
+<div class="flex flex-col">
+<span class="font-title text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">MJ Perfume &amp; Attar</span>
+<span class="font-body text-label-md text-light-secondary" data-design-text-token="label-md">Royal Emerald Atelier</span>
+</div>
+</button>
+<nav aria-label="Primary" class="col-span-12 flex flex-wrap items-center justify-center gap-3 lg:col-span-5 lg:gap-6">
+<button class="nav-tab font-body text-label-lg text-light-primary border-b-2 border-light-primary pb-1" data-nav="atelier" onclick="switchView('atelier')" type="button">Atelier</button>
+<button class="nav-tab font-body text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1" data-nav="catalog" onclick="switchView('catalog')" type="button">Catalog</button>
+<button class="nav-tab font-body text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1" data-nav="detail" onclick="switchView('detail')" type="button">Signature Oud</button>
+<button class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary pb-1" onclick="openAccountModal()" type="button">Customer Service</button>
+</nav>
+<div class="col-span-6 lg:col-span-4 flex items-center justify-end gap-2">
+<button class="hidden sm:inline-flex items-center gap-1.5 bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant px-3 py-2 font-body text-label-md hover:border-light-primary" onclick="openAccountModal()" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">person</span>
+<span>Account</span>
+</button>
+<button class="nav-tab inline-flex items-center gap-1.5 bg-light-surface-container-low text-light-primary border border-light-primary px-3 py-2 font-body text-label-md hover:bg-light-surface-container" data-nav="admin" onclick="switchView('admin')" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">admin_panel_settings</span>
+<span>Admin Panel</span>
+</button>
+<button class="inline-flex items-center justify-center gap-2 px-3 h-10 bg-light-primary text-light-on-primary font-body text-label-md hover:bg-light-primary-container" id="open-bag-btn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">shopping_bag</span>
+<span class="tabular-nums" id="bag-count">Bag (2)</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-1">
+<!-- VIEW 1: ATELIER HOMEPAGE -->
+<div class="view-panel" id="view-atelier">
+<section class="border-b border-light-outline-variant bg-light-surface-container-low">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 pt-10 pb-14">
+<div class="border border-light-outline-variant bg-light-surface-container-lowest">
+<div class="grid grid-cols-1 lg:grid-cols-12">
+<div class="lg:col-span-6 p-8 lg:p-12 flex flex-col justify-between gap-8 border-b lg:border-b-0 lg:border-r border-light-outline-variant">
+<div class="flex flex-col gap-5">
+<div class="flex items-center gap-3">
+<span class="inline-block w-8 h-px bg-light-secondary"></span>
+<span class="font-body text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Pure Deg-Bhapka Distillations</span>
+</div>
+<h1 class="font-display text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+                      Pure Botanical Attars &amp; Rare Oud Perfumery
+                    </h1>
+<p class="font-body text-body-lg text-light-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+                      Hand-poured in small batches using aged Assam agarwood, Kashmiri saffron, and Kannauj Damascus rose. Alcohol-free attars and high-concentration Eau de Parfum.
+                    </p>
+</div>
+<div class="flex flex-wrap items-center gap-4">
+<button class="inline-flex items-center gap-2 bg-light-primary text-light-on-primary px-6 py-3.5 font-body text-label-lg hover:bg-light-primary-container" onclick="switchView('catalog')" type="button">
+<span>Explore Collection</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<a class="inline-flex items-center gap-2 bg-light-secondary text-light-on-secondary px-6 py-3.5 font-body text-label-lg hover:opacity-90" href="https://wa.me/918940116947" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">chat</span>
+<span>Order on WhatsApp</span>
+</a>
+</div>
+</div>
+<div class="lg:col-span-6 min-h-[360px] lg:min-h-[480px] bg-light-surface-container">
+<img alt="MJ Perfume and Attar atelier" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCKGcReiCmwpwzNmr1tDXY3kJw9cdAKoGKQbdxNcuf-yIQz6CV1Et8vFrXHG_v03aEOIgQSqpqgU-YXl4Dl7WZWVsfA9xnUV-x_xk9vQhTlPzkm6sAlcgp1NRiEtCkNr9Pnyt4U-Yv_wybQRD9fWBOsMek2xdl7EVUZOfhlde_25q3dPnce58EF0Bm35kzUsbFyuL6mRgBNhvlPyV822-iFA2abswwknVD-ovF7JasuBMNfN66EfM8EtEGdpQ"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Pairings with MRP & Offer Price -->
+<section class="py-16 border-b border-light-outline-variant">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 flex flex-col gap-10">
+<div class="flex flex-wrap items-end justify-between gap-4 border-b border-light-outline-variant pb-6">
+<div class="flex flex-col gap-2">
+<span class="font-body text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Curated Duos</span>
+<h2 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Signature Attar &amp; Perfume Pairings</h2>
+</div>
+<button class="inline-flex items-center gap-1.5 font-body text-label-lg text-light-primary hover:underline" onclick="switchView('catalog')" type="button">
+<span>View Full Catalog</span>
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+<article class="h-full bg-light-surface-container-lowest border border-light-outline-variant grid grid-cols-1 sm:grid-cols-12">
+<div class="sm:col-span-5 aspect-[3/4] sm:aspect-auto bg-light-surface-container-low border-b sm:border-b-0 sm:border-r border-light-outline-variant">
+<img alt="Royal Assam Oud" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCPcShKVlzmiUQac8zey0r5SrcAokZl1rHmUyMQxDb3hoV7_GPh2Tjba4JivMKu0lnNLBBbrxQWszLscSJM-aiaUTKiyNQDZQTTozG8rht7Wq-bSn43ReQfGI8A253GALhMdWaUn8y-qCEtuFsnXYdUjFHNZqDlVD3qEjSe-sYHTTurzpyitogCCgbr4Do25q--1VxITCJzwS_sLeBZbqxNR2U_ABa1qvKsqcnR9rdSy3TxiRkj_hk1"/>
+</div>
+<div class="sm:col-span-7 p-6 lg:p-8 flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-3">
+<span class="font-body text-label-md text-light-secondary uppercase">Pure Attar • 12 ml Tola</span>
+<h3 class="font-headline text-headline-md text-light-on-surface">Royal Assam Oud</h3>
+<p class="font-body text-body-md text-light-on-surface-variant">Aged wild agarwood oil layered with warm Kashmiri saffron and golden amber resin.</p>
+</div>
+<footer class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title text-title-lg text-light-primary tabular-nums">₹1,850</span>
+<span class="px-2 py-0.5 bg-light-secondary-container text-light-on-secondary-container font-body text-label-md">23% OFF</span>
+</div>
+<span class="font-body text-label-md text-light-on-surface-variant line-through tabular-nums">MRP ₹2,400</span>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="bg-light-primary text-light-on-primary px-3 py-2 font-body text-label-md hover:bg-light-primary-container" onclick="addToBag('Royal Assam Oud (12 ml)', 1850)" type="button">Add to Bag</button>
+<button class="border border-light-outline-variant text-light-on-surface px-3 py-2 font-body text-label-md hover:border-light-primary" onclick="switchView('detail')" type="button">Details</button>
+</div>
+</footer>
+</div>
+</article>
+<article class="h-full bg-light-surface-container-lowest border border-light-outline-variant grid grid-cols-1 sm:grid-cols-12">
+<div class="sm:col-span-5 aspect-[3/4] sm:aspect-auto bg-light-surface-container-low border-b sm:border-b-0 sm:border-r border-light-outline-variant">
+<img alt="Saffron Noir" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrDPr8EN8YuRvLB9GDyf7QDeQT6JFY38vBfhL_rm6BbXRur3elAjC4uzaYIADJjyv6ZXTgdQYQFydL4g5__nM2Zfo-ukXX0pf_vgeDt76KBGCA-xgFVRQJYJ4TXjwd2YOS8tqVPpE3qvyfjMh7g4jxsKFhNM7ECbk1tOyW6WuHMEt4MK8wR8RDxUNmy2eTHAHq70FSauLO_BSiOKyFWFmZKFaLOK1PZGEeHkCjOV5c8ipXeUuhJFwy9byhFj2W0"/>
+</div>
+<div class="sm:col-span-7 p-6 lg:p-8 flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-3">
+<span class="font-body text-label-md text-light-secondary uppercase">Eau de Parfum • 50 ml</span>
+<h3 class="font-headline text-headline-md text-light-on-surface">Saffron Noir</h3>
+<p class="font-body text-body-md text-light-on-surface-variant">32% Extrait concentration blending Pampore saffron threads, smoked vetiver, and patchouli.</p>
+</div>
+<footer class="pt-4 border-t border-light-outline-variant flex flex-wrap items-center justify-between gap-3">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title text-title-lg text-light-primary tabular-nums">₹2,450</span>
+<span class="px-2 py-0.5 bg-light-secondary-container text-light-on-secondary-container font-body text-label-md">21% OFF</span>
+</div>
+<span class="font-body text-label-md text-light-on-surface-variant line-through tabular-nums">MRP ₹3,100</span>
+</div>
+<div class="flex items-center gap-2 shrink-0">
+<button class="bg-light-primary text-light-on-primary px-3 py-2 font-body text-label-md hover:bg-light-primary-container" onclick="addToBag('Saffron Noir (50 ml)', 2450)" type="button">Add to Bag</button>
+<button class="border border-light-outline-variant text-light-on-surface px-3 py-2 font-body text-label-md hover:border-light-primary" onclick="switchView('detail')" type="button">Details</button>
+</div>
+</footer>
+</div>
+</article>
+</div>
+</div>
+</section>
+<!-- Boutiques & Heritage -->
+<section class="py-16 bg-light-surface-container-low">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="bg-light-surface-container-lowest border border-light-outline-variant p-8 flex flex-col gap-3">
+<span class="font-body text-label-md text-light-secondary uppercase">Mumbai Flagship</span>
+<h3 class="font-headline text-headline-md text-light-on-surface">Crawford Market Atelier</h3>
+<p class="font-body text-body-md text-light-on-surface-variant">Shop 14, Heritage Fragrance Arcade, Abdul Rehman Street, Mumbai 400003</p>
+<span class="font-body text-label-md text-light-primary tabular-nums">Open Daily 11:00 AM – 9:30 PM • +91 89401 16947</span>
+</div>
+<div class="bg-light-surface-container-lowest border border-light-outline-variant p-8 flex flex-col gap-3">
+<span class="font-body text-label-md text-light-secondary uppercase">Distillation House</span>
+<h3 class="font-headline text-headline-md text-light-on-surface">Kannauj Heritage Stills</h3>
+<p class="font-body text-body-md text-light-on-surface-variant">28 Copper Still Lane, Makrand Nagar, Kannauj, UP 209726</p>
+<span class="font-body text-label-md text-light-primary">100% Alcohol-Free • Wedding Trousseau &amp; Bulk Orders</span>
+</div>
+</div>
+</section>
+</div>
+<!-- VIEW 2: CATALOG -->
+<div class="view-panel hidden py-12" id="view-catalog">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 flex flex-col gap-8">
+<div class="flex flex-wrap items-end justify-between gap-4 border-b border-light-outline-variant pb-6">
+<div>
+<span class="font-body text-label-md text-light-secondary uppercase">The Fragrance Ledger</span>
+<h1 class="font-display text-display-md text-light-on-surface">Perfume &amp; Attar Catalog</h1>
+</div>
+<div class="flex flex-wrap gap-2">
+<button class="px-4 py-1.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-md" onclick="filterCatalog('all')" type="button">All</button>
+<button class="px-4 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-body text-label-md" onclick="filterCatalog('attar')" type="button">Pure Attars</button>
+<button class="px-4 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest font-body text-label-md" onclick="filterCatalog('edp')" type="button">Eau de Parfum</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+<article class="cat-card h-full bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between" data-cat="attar">
+<div class="aspect-[3/4] bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+<img alt="Kannauj Ruh Gulab" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrBtnogZEdRqApOUfsUPHBZ759b6fpHBCiA-upJG-Cq7W_bPd_MAn2ysAH1-7cq0Ggj791qVx3AmyeW2gzwDojDa4PtwrgJ3fxetVaCo8oX-EIet_PYjxYtiFXXWQd2Jutc9a5QKRvqryoMNAvXiyKaJYXI1VGuOeO00KikpDsLoORf0ItSsukec5in5osA57ZwUdjSUUdbtkgm6Y1-oR8mVS5si-2NDSkK93m0LKNSeVjTJDpx-Igzx0w"/>
+</div>
+<div class="p-6 flex flex-col justify-between flex-1 gap-4">
+<div>
+<span class="font-body text-label-md text-light-secondary uppercase">Pure Attar • 6 ml</span>
+<h2 class="font-title text-title-lg text-light-on-surface">Kannauj Ruh Gulab</h2>
+<p class="font-body text-body-md text-light-on-surface-variant">Damascus rose petals distilled into Mysore sandalwood.</p>
+</div>
+<footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-body text-title-md text-light-primary tabular-nums">₹1,250</span>
+<span class="px-1.5 py-0.5 bg-light-secondary-container text-light-on-secondary-container font-body text-label-md">24% OFF</span>
+</div>
+<span class="font-body text-label-md text-light-on-surface-variant line-through tabular-nums">MRP ₹1,650</span>
+</div>
+<button class="bg-light-primary text-light-on-primary px-4 py-2 font-body text-label-md" onclick="addToBag('Kannauj Ruh Gulab (6 ml)', 1250)" type="button">Add to Bag</button>
+</footer>
+</div>
+</article>
+<article class="cat-card h-full bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between" data-cat="edp">
+<div class="aspect-[3/4] bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+<img alt="Mysore Sandalwood Mist" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrC5EyAwj9DpgQR_FHuvQd0igid-_5yfY7s4XknNia9atweQdbdancciZoyPHql22cTpfLI9UKsmamTv9XyP9tP6LMVu3F0UnSXllF4oSODrQEDOl5I0AlZAKrHnRyrq6OWqi4Y3fJRQnaJfRb6Nda3sSnjer8nnkFltmFScmKlQ3FTlNGjAqMDX9oQlEXW6EeFyH5mYhkmt0OCvwWdFLUc7kEKiB4V8aOrr29V3zfOkY30C3pvln2DjxWJ6ZdGHJ-Q"/>
+</div>
+<div class="p-6 flex flex-col justify-between flex-1 gap-4">
+<div>
+<span class="font-body text-label-md text-light-secondary uppercase">Eau de Parfum • 100 ml</span>
+<h2 class="font-title text-title-lg text-light-on-surface">Mysore Sandalwood Mist</h2>
+<p class="font-body text-body-md text-light-on-surface-variant">Creamy aged sandalwood lifted by green cardamom and cedar.</p>
+</div>
+<footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-body text-title-md text-light-primary tabular-nums">₹2,950</span>
+<span class="px-1.5 py-0.5 bg-light-secondary-container text-light-on-secondary-container font-body text-label-md">22% OFF</span>
+</div>
+<span class="font-body text-label-md text-light-on-surface-variant line-through tabular-nums">MRP ₹3,800</span>
+</div>
+<button class="bg-light-primary text-light-on-primary px-4 py-2 font-body text-label-md" onclick="addToBag('Mysore Sandalwood Mist (100 ml)', 2950)" type="button">Add to Bag</button>
+</footer>
+</div>
+</article>
+<article class="cat-card h-full bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between" data-cat="attar">
+<div class="aspect-[3/4] bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden">
+<img alt="Jannat White Musk" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCa4cYXO60ucHz_U8ptROyYBlDPhB9QMInO8MWSI5yGLD9jHbsU2dXq_j9Axl0D6qsrXrASot5P3imViJ5rYfqobIM2rzuOkPnn1KdnmE2O7QRrldSLLuYpg5cXFYu2iExd_pp18iZxjHJIbKi4z8SVVoXh89yMGWH2_eSGYNU3OjleT29WPojQeLHztE0Gly-XY3wMsNn-sivBkh_ngGqjxNrOmPMJBhBEQHtWu-50VSWm0ajpkTlz"/>
+</div>
+<div class="p-6 flex flex-col justify-between flex-1 gap-4">
+<div>
+<span class="font-body text-label-md text-light-secondary uppercase">Pure Attar • 12 ml</span>
+<h2 class="font-title text-title-lg text-light-on-surface">Jannat White Musk</h2>
+<p class="font-body text-body-md text-light-on-surface-variant">Silky botanical musk infused with jasmine and bergamot.</p>
+</div>
+<footer class="pt-4 border-t border-light-outline-variant flex items-center justify-between gap-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-body text-title-md text-light-primary tabular-nums">₹1,100</span>
+<span class="px-1.5 py-0.5 bg-light-secondary-container text-light-on-secondary-container font-body text-label-md">27% OFF</span>
+</div>
+<span class="font-body text-label-md text-light-on-surface-variant line-through tabular-nums">MRP ₹1,500</span>
+</div>
+<button class="bg-light-primary text-light-on-primary px-4 py-2 font-body text-label-md" onclick="addToBag('Jannat White Musk (12 ml)', 1100)" type="button">Add to Bag</button>
+</footer>
+</div>
+</article>
+</div>
+</div>
+</div>
+<!-- VIEW 3: PRODUCT DETAIL & REVIEWS -->
+<div class="view-panel hidden py-12" id="view-detail">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 flex flex-col gap-12">
+<div class="grid grid-cols-1 lg:grid-cols-12 border border-light-outline-variant bg-light-surface-container-lowest">
+<div class="lg:col-span-6 aspect-[3/4] bg-light-surface-container-low border-b lg:border-b-0 lg:border-r border-light-outline-variant">
+<img alt="Royal Assam Oud" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/ALJJyrCPcShKVlzmiUQac8zey0r5SrcAokZl1rHmUyMQxDb3hoV7_GPh2Tjba4JivMKu0lnNLBBbrxQWszLscSJM-aiaUTKiyNQDZQTTozG8rht7Wq-bSn43ReQfGI8A253GALhMdWaUn8y-qCEtuFsnXYdUjFHNZqDlVD3qEjSe-sYHTTurzpyitogCCgbr4Do25q--1VxITCJzwS_sLeBZbqxNR2U_ABa1qvKsqcnR9rdSy3TxiRkj_hk1"/>
+</div>
+<div class="lg:col-span-6 p-8 lg:p-12 flex flex-col justify-between gap-6">
+<div class="flex flex-col gap-4">
+<span class="font-body text-label-md text-light-secondary uppercase">Batch MJ-2026-04 • Pure Attar</span>
+<h1 class="font-display text-display-md text-light-on-surface">Royal Assam Oud</h1>
+<div class="flex flex-wrap items-center gap-3">
+<span class="font-headline text-headline-lg text-light-primary tabular-nums">₹1,850</span>
+<span class="font-body text-title-md text-light-on-surface-variant line-through tabular-nums">MRP ₹2,400</span>
+<span class="px-2.5 py-0.5 bg-light-secondary-container text-light-on-secondary-container font-body text-label-md">23% OFF</span>
+</div>
+<p class="font-body text-body-lg text-light-on-surface-variant">
+                  Wild-harvested Assam agarwood aged over four years, warmed with Kashmiri saffron threads and golden amber.
+                </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t border-light-outline-variant">
+<button class="bg-light-primary text-light-on-primary py-3.5 font-body text-label-md" onclick="addToBag('Royal Assam Oud (12 ml)', 1850)" type="button">Add to Bag</button>
+<button class="border border-light-primary text-light-primary py-3.5 font-body text-label-md" onclick="openBagDrawer()" type="button">Pay via UPI</button>
+<a class="inline-flex items-center justify-center bg-light-secondary text-light-on-secondary py-3.5 font-body text-label-md" href="https://wa.me/918940116947" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<article class="border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-2">
+<div class="flex justify-between"><span class="font-body text-title-md">Imran Sheikh • Mumbai</span><span class="font-body text-label-md text-light-secondary">5.0 ★</span></div>
+<p class="font-body text-body-md text-light-on-surface-variant">"Ekdam pure Assam oud hai! Subah lagaya tha aur raat tak khushboo bani rahi."</p>
+</article>
+<article class="border border-light-outline-variant bg-light-surface-container-lowest p-6 flex flex-col gap-2">
+<div class="flex justify-between"><span class="font-body text-title-md">Zoya Khan • Delhi</span><span class="font-body text-label-md text-light-secondary">5.0 ★</span></div>
+<p class="font-body text-body-md text-light-on-surface-variant">"Ordered via UPI and got WhatsApp tracking &amp; Bill PDF within 1 hour."</p>
+</article>
+</div>
+</div>
+</div>
+<!-- VIEW 4: ADMIN PANEL (AUTO SALES, CRUD, GOOGLE SHEET, BILL PDF) -->
+<div class="view-panel hidden py-12" id="view-admin">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 flex flex-col gap-10">
+<!-- Auto Sales & Revenue Metrics -->
+<section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-light-outline-variant bg-light-surface-container-lowest">
+<div class="p-6 border-b sm:border-b-0 sm:border-r border-light-outline-variant flex flex-col gap-2">
+<span class="font-body text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Auto Sales (This Month)</span>
+<span class="font-headline text-headline-lg text-light-primary tabular-nums" data-design-text-token="headline-lg">₹1,48,650</span>
+<span class="font-body text-body-md text-light-secondary" data-design-text-token="body-md">+18% vs last month</span>
+</div>
+<div class="p-6 border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col gap-2">
+<span class="font-body text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">UPI Payments Received</span>
+<span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">64 Orders</span>
+<span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">UPI ID: mjperfumes@upi</span>
+</div>
+<div class="p-6 border-b sm:border-b-0 sm:border-r border-light-outline-variant flex flex-col gap-2">
+<span class="font-body text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">WhatsApp Orders</span>
+<span class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">39 Orders</span>
+<span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">+91 89401 16947</span>
+</div>
+<div class="p-6 flex flex-col gap-2">
+<span class="font-body text-label-md text-light-on-surface-variant uppercase" data-design-text-token="label-md">Google Sheet Sync</span>
+<span class="font-headline text-headline-lg text-light-primary" data-design-text-token="headline-lg">Connected</span>
+<span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" id="last-sync-text">Last synced: Just now</span>
+</div>
+</section>
+<!-- Google Sheets Integration & Access Card -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Google Sheets Sync Card -->
+<div class="lg:col-span-8 border border-light-outline-variant bg-light-surface-container-low p-6 lg:p-8 flex flex-col gap-5">
+<div class="flex flex-wrap items-center justify-between gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-body text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Live Spreadsheet Bridge</span>
+<h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Google Sheet Access &amp; Auto-Sync</h2>
+</div>
+<button class="inline-flex items-center gap-2 bg-light-primary text-light-on-primary px-5 py-2.5 rounded-none font-body text-label-md hover:bg-light-primary-container" id="sync-sheet-btn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">sync</span>
+<span data-design-text-token="label-md">Sync to Google Sheet</span>
+</button>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end">
+<label class="sm:col-span-9 flex flex-col gap-1.5">
+<span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Connected Google Sheet URL</span>
+<input class="w-full rounded-none border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0" id="sheet-url-input" type="url" value="https://www.sheetrocket.com/api/v1/cmwvs06v100nznx01tcs5gicm/mj-perfume-and-attar/45ri/sheet1"/>
+</label>
+<button class="sm:col-span-3 inline-flex items-center justify-center gap-2 border border-light-primary bg-light-surface-container-lowest text-light-primary px-4 py-2.5 rounded-none font-body text-label-md hover:bg-light-surface-container" id="export-csv-btn" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">download</span>
+<span data-design-text-token="label-md">Export Sheet CSV</span>
+</button>
+</div>
+<p class="font-body text-body-md text-light-on-surface-variant" id="sync-status-msg">
+              Every new UPI order, WhatsApp checkout, and product price update automatically logs to your Google Sheet.
+            </p>
+</div>
+<!-- Owner Access Card -->
+<div class="lg:col-span-4 border border-light-outline-variant bg-light-surface-container-lowest p-6 lg:p-8 flex flex-col justify-between gap-4">
+<div class="flex flex-col gap-2">
+<span class="font-body text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Access Card</span>
+<h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Owner &amp; Staff Login</h2>
+<p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Logged in via Email &amp; WhatsApp 2FA. Only authorized admins can add, update, or delete catalog items.
+              </p>
+</div>
+<div class="border-t border-light-outline-variant pt-4 flex flex-col gap-2">
+<span class="font-body text-label-md text-light-on-surface">Email: owner@mjperfumes.in</span>
+<span class="font-body text-label-md text-light-on-surface tabular-nums">WhatsApp: +91 89401 16947</span>
+</div>
+</div>
+</section>
+<!-- MJ AI TEAM: FOUR SPECIALIZED ASSISTANTS -->
+<section class="border border-light-outline-variant bg-light-surface-container-lowest p-6 lg:p-8 flex flex-col gap-6" id="mj-ai-team">
+  <div class="flex flex-col gap-2">
+    <span class="font-body text-label-md text-light-secondary uppercase">MJ AI TEAM</span>
+    <h2 class="font-headline text-headline-md text-light-on-surface">Your 4 AI Assistants</h2>
+    <p class="font-body text-body-md text-light-on-surface-variant">Choose an assistant, give it a task, and review its response. AI model connection is required for live AI replies.</p>
+  </div>
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+    <button type="button" class="mj-agent border border-light-primary bg-light-primary text-white p-4 text-left" data-agent="sales"><span class="block text-2xl mb-2">🛍️</span><strong>AI Sales</strong><span class="block text-xs mt-1">Customer enquiries & product suggestions</span></button>
+    <button type="button" class="mj-agent border border-light-outline-variant p-4 text-left" data-agent="stock"><span class="block text-2xl mb-2">📦</span><strong>AI Stock & Accounts</strong><span class="block text-xs mt-1">Stock, prices & sales records</span></button>
+    <button type="button" class="mj-agent border border-light-outline-variant p-4 text-left" data-agent="marketing"><span class="block text-2xl mb-2">📣</span><strong>AI Marketing</strong><span class="block text-xs mt-1">Offers, captions & promotions</span></button>
+    <button type="button" class="mj-agent border border-light-outline-variant p-4 text-left" data-agent="manager"><span class="block text-2xl mb-2">🧠</span><strong>AI Business Manager</strong><span class="block text-xs mt-1">Reports & business planning</span></button>
+  </div>
+  <div class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+    <label class="lg:col-span-9 flex flex-col gap-2"><span class="font-body text-label-md">Your instruction</span><textarea id="mj-ai-prompt" rows="3" class="w-full border border-light-outline-variant p-3" placeholder="Example: Create a WhatsApp offer for Shanaya 6 ml..."></textarea></label>
+    <div class="lg:col-span-3 flex flex-col justify-end gap-2"><button id="mj-ai-run" type="button" class="bg-light-primary text-white px-5 py-3">Ask selected AI</button><span id="mj-ai-status" class="text-xs text-light-on-surface-variant">AI connection not configured</span></div>
+  </div>
+  <div id="mj-ai-answer" class="hidden whitespace-pre-wrap border border-light-outline-variant bg-light-surface-container-low p-4 text-sm" aria-live="polite"></div>
+  <details class="border-t border-light-outline-variant pt-4">
+    <summary class="cursor-pointer font-body text-label-md">AI connection settings (owner only)</summary>
+    <div class="pt-3 flex flex-col gap-2"><label for="mj-ai-endpoint" class="text-sm">Secure AI backend URL</label><input id="mj-ai-endpoint" type="url" placeholder="https://your-secure-server.com/api/assistant" class="w-full border border-light-outline-variant p-3"><button id="mj-ai-save" type="button" class="self-start border border-light-primary text-light-primary px-4 py-2">Save connection</button><p class="text-xs text-light-on-surface-variant">Do not paste an AI secret/API key here. The secret must stay on a secure server; this website only calls your backend.</p></div>
+  </details>
+</section>
+<!-- Product Management: Add, Update, Delete -->
+<section class="border border-light-outline-variant bg-light-surface-container-lowest">
+<div class="p-6 lg:p-8 border-b border-light-outline-variant flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-body text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Catalog Control</span>
+<h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Add, Update or Delete Products</h2>
+</div>
+<!-- Quick Add Product Form -->
+<form class="flex flex-wrap items-center gap-3" id="add-product-form">
+<input class="rounded-none border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0" id="new-prod-name" placeholder="Fragrance Name" required="" type="text"/>
+<input class="w-28 rounded-none border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0" id="new-prod-vol" placeholder="Volume (12 ml)" required="" type="text"/>
+<input class="w-24 rounded-none border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0" id="new-prod-mrp" placeholder="MRP ₹" required="" type="number"/>
+<input class="w-24 rounded-none border border-light-outline-variant bg-light-surface-container-lowest px-3.5 py-2 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-0" id="new-prod-price" placeholder="Offer ₹" required="" type="number"/>
+<button class="inline-flex items-center gap-1.5 bg-light-primary text-light-on-primary px-5 py-2 rounded-none font-body text-label-md hover:bg-light-primary-container" type="submit">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">add</span>
+<span data-design-text-token="label-md">Add Product</span>
+</button>
+</form>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+<th class="p-4 font-body text-label-md text-light-on-surface">Product Name</th>
+<th class="p-4 font-body text-label-md text-light-on-surface">Type &amp; Volume</th>
+<th class="p-4 font-body text-label-md text-light-on-surface">MRP (₹)</th>
+<th class="p-4 font-body text-label-md text-light-on-surface">Offer Price (₹)</th>
+<th class="p-4 font-body text-label-md text-light-on-surface">Stock</th>
+<th class="p-4 font-body text-label-md text-light-on-surface text-right">Actions</th>
+</tr>
+</thead>
+<tbody id="admin-product-rows">
+<tr class="border-b border-light-outline-variant">
+<td class="p-4 font-body text-title-md text-light-on-surface">Royal Assam Oud</td>
+<td class="p-4 font-body text-body-md text-light-on-surface-variant">Pure Attar • 12 ml</td>
+<td class="p-4 font-body text-body-md text-light-on-surface-variant line-through tabular-nums">₹2,400</td>
+<td class="p-4 font-body text-title-md text-light-primary tabular-nums">₹1,850</td>
+<td class="p-4 font-body text-label-md text-light-primary">In Stock (42)</td>
+<td class="p-4 text-right space-x-2">
+<button class="border border-light-primary text-light-primary px-3 py-1.5 font-body text-label-md hover:bg-light-surface-container-low" onclick="editPrice(this)" type="button">Update</button>
+<button class="border border-light-error text-light-error px-3 py-1.5 font-body text-label-md hover:bg-light-error-container" onclick="deleteRow(this)" type="button">Delete</button>
+</td>
+</tr>
+<tr class="border-b border-light-outline-variant">
+<td class="p-4 font-body text-title-md text-light-on-surface">Saffron Noir</td>
+<td class="p-4 font-body text-body-md text-light-on-surface-variant">Eau de Parfum • 50 ml</td>
+<td class="p-4 font-body text-body-md text-light-on-surface-variant line-through tabular-nums">₹3,100</td>
+<td class="p-4 font-body text-title-md text-light-primary tabular-nums">₹2,450</td>
+<td class="p-4 font-body text-label-md text-light-primary">In Stock (28)</td>
+<td class="p-4 text-right space-x-2">
+<button class="border border-light-primary text-light-primary px-3 py-1.5 font-body text-label-md hover:bg-light-surface-container-low" onclick="editPrice(this)" type="button">Update</button>
+<button class="border border-light-error text-light-error px-3 py-1.5 font-body text-label-md hover:bg-light-error-container" onclick="deleteRow(this)" type="button">Delete</button>
+</td>
+</tr>
+<tr class="border-b border-light-outline-variant">
+<td class="p-4 font-body text-title-md text-light-on-surface">Kannauj Ruh Gulab</td>
+<td class="p-4 font-body text-body-md text-light-on-surface-variant">Pure Attar • 6 ml</td>
+<td class="p-4 font-body text-body-md text-light-on-surface-variant line-through tabular-nums">₹1,650</td>
+<td class="p-4 font-body text-title-md text-light-primary tabular-nums">₹1,250</td>
+<td class="p-4 font-body text-label-md text-light-primary">In Stock (65)</td>
+<td class="p-4 text-right space-x-2">
+<button class="border border-light-primary text-light-primary px-3 py-1.5 font-body text-label-md hover:bg-light-surface-container-low" onclick="editPrice(this)" type="button">Update</button>
+<button class="border border-light-error text-light-error px-3 py-1.5 font-body text-label-md hover:bg-light-error-container" onclick="deleteRow(this)" type="button">Delete</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<!-- Customer Bill PDF & Invoice Dispatch -->
+<section class="border border-light-outline-variant bg-light-surface-container-lowest">
+<div class="p-6 lg:p-8 border-b border-light-outline-variant flex flex-wrap items-center justify-between gap-4">
+<div class="flex flex-col gap-1">
+<span class="font-body text-label-md text-light-secondary uppercase" data-design-text-token="label-md">Billing &amp; Invoices</span>
+<h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Send Customer Bill PDF</h2>
+</div>
+<span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Generate GST-ready MJ Perfume &amp; Attar bills and send directly to customers on WhatsApp or Email.</span>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+<th class="p-4 font-body text-label-md text-light-on-surface">Invoice No.</th>
+<th class="p-4 font-body text-label-md text-light-on-surface">Customer</th>
+<th class="p-4 font-body text-label-md text-light-on-surface">Items</th>
+<th class="p-4 font-body text-label-md text-light-on-surface">Amount (₹)</th>
+<th class="p-4 font-body text-label-md text-light-on-surface">Payment</th>
+<th class="p-4 font-body text-label-md text-light-on-surface text-right">Bill PDF</th>
+</tr>
+</thead>
+<tbody>
+<tr class="border-b border-light-outline-variant">
+<td class="p-4 font-body text-label-md text-light-on-surface tabular-nums">MJ-INV-1042</td>
+<td class="p-4 font-body text-body-md text-light-on-surface">Imran Sheikh (+91 98201 44120)</td>
+<td class="p-4 font-body text-body-md text-light-on-surface-variant">Royal Assam Oud (12 ml) × 1</td>
+<td class="p-4 font-body text-title-md text-light-primary tabular-nums">₹1,850</td>
+<td class="p-4 font-body text-label-md text-light-primary">UPI Paid</td>
+<td class="p-4 text-right space-x-2">
+<button class="inline-flex items-center gap-1.5 bg-light-primary text-light-on-primary px-3.5 py-1.5 font-body text-label-md hover:bg-light-primary-container" onclick="openBillModal('MJ-INV-1042', 'Imran Sheikh', '+91 98201 44120', 'Royal Assam Oud (12 ml)', 2400, 1850)" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">picture_as_pdf</span>
+<span>View &amp; Send PDF</span>
+</button>
+</td>
+</tr>
+<tr class="border-b border-light-outline-variant">
+<td class="p-4 font-body text-label-md text-light-on-surface tabular-nums">MJ-INV-1041</td>
+<td class="p-4 font-body text-body-md text-light-on-surface">Zoya Khan (+91 99104 77231)</td>
+<td class="p-4 font-body text-body-md text-light-on-surface-variant">Saffron Noir (50 ml) × 1</td>
+<td class="p-4 font-body text-title-md text-light-primary tabular-nums">₹2,450</td>
+<td class="p-4 font-body text-label-md text-light-secondary">WhatsApp Order</td>
+<td class="p-4 text-right space-x-2">
+<button class="inline-flex items-center gap-1.5 bg-light-primary text-light-on-primary px-3.5 py-1.5 font-body text-label-md hover:bg-light-primary-container" onclick="openBillModal('MJ-INV-1041', 'Zoya Khan', '+91 99104 77231', 'Saffron Noir (50 ml)', 3100, 2450)" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[16px]">picture_as_pdf</span>
+<span>View &amp; Send PDF</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-light-primary text-light-on-primary border-t border-light-outline-variant">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 py-10 flex flex-wrap items-center justify-between gap-6">
+<div class="flex items-center gap-3">
+<img alt="MJ Crest" class="w-10 h-10 object-cover border border-light-on-primary-container" src="https://lh3.googleusercontent.com/aida/ALJJyrAwEGtYWmx_cpRjKXW7l2qm29w6ERi63EewJWXOzTL6CDldqnNA0H-tUygjLe29go8L1l_y590c6xlAI7waH_8dpv3y0MAMMnop8v5HbXldzGi7erK4jAqn5NFSVOErDnnmQeqAHzdrxKWbIHur7P5Es-JgoaTaZsO4zHuPJxFUJwKNU0ddYbCGdss698kDtGVGmHka2n-3EI6X9N_NIe1k0FIpq2Pqly5S9Dfwouzz-TPst_54"/>
+<span class="font-title text-title-lg text-light-on-primary">MJ Perfume &amp; Attar</span>
+</div>
+<div class="flex flex-wrap gap-6 font-body text-body-md text-light-on-primary-container">
+<span>WhatsApp: +91 89401 16947</span>
+<span>Instagram: @MJPERFUMES</span>
+<span>Facebook: MJ PERFUME &amp; ATTAR</span>
+</div>
+</div>
+</footer>
+<!-- Bag & UPI Modal -->
+<div class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex justify-end" id="bag-drawer">
+<div class="w-full max-w-md bg-light-surface border-l border-light-outline-variant min-h-[1024px] p-6 flex flex-col justify-between gap-6" data-stitch-vh="min-h-[1024px]===min-h-screen">
+<div class="flex flex-col gap-4">
+<div class="flex items-center justify-between border-b border-light-outline-variant pb-4">
+<h3 class="font-headline text-headline-md text-light-on-surface">Your Bag &amp; UPI Checkout</h3>
+<button class="w-9 h-9 border border-light-outline-variant flex items-center justify-center" onclick="closeBagDrawer()" type="button"><span class="material-symbols-outlined">close</span></button>
+</div>
+<div class="flex flex-col gap-3" id="bag-items"></div>
+</div>
+<div class="border-t border-light-outline-variant pt-4 flex flex-col gap-3">
+<div class="flex justify-between font-title text-title-lg"><span>Total</span><span class="tabular-nums" id="bag-total">₹0</span></div>
+<button class="w-full bg-light-primary text-light-on-primary py-3 font-body text-label-lg" onclick="window.location.href='upi://pay?pa=mjperfumes@upi&amp;pn=MJ%20Perfume%20%26%20Attar&amp;cu=INR'" type="button">Pay via UPI (mjperfumes@upi)</button>
+<a class="w-full text-center bg-light-secondary text-light-on-secondary py-3 font-body text-label-lg" href="https://wa.me/918940116947" id="bag-wa-link" rel="noopener noreferrer" target="_blank">Order on WhatsApp</a>
+</div>
+</div>
+</div>
+<!-- Account & Support Modal -->
+<div class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-4" id="account-modal">
+<div class="w-full max-w-md bg-light-surface border border-light-outline-variant p-6 flex flex-col gap-4">
+<div class="flex justify-between items-center border-b border-light-outline-variant pb-3">
+<h3 class="font-headline text-headline-md">Customer Account &amp; Service</h3>
+<button class="w-8 h-8 border border-light-outline-variant flex items-center justify-center" onclick="closeAccountModal()" type="button"><span class="material-symbols-outlined">close</span></button>
+</div>
+<input class="w-full rounded-none border border-light-outline-variant px-3.5 py-2.5 font-body text-body-md" placeholder="Email or Mobile Number" type="text"/>
+<button class="w-full bg-light-primary text-light-on-primary py-3 font-body text-label-lg" onclick="closeAccountModal()" type="button">Sign In / Track Orders</button>
+<p class="font-body text-body-md text-light-on-surface-variant">24/7 Support: +91 89401 16947 • care@mjperfumes.in</p>
+</div>
+</div>
+<!-- Bill PDF Modal -->
+</div>
+<script>
+(function () {
+  'use strict';
+
+  const $ = (id) => document.getElementById(id);
+  const money = (n) => '₹' + Number(n || 0).toLocaleString('en-IN');
+  const STORAGE_KEY = 'mj_perfume_products_v2';
+  const SHEET_URL_KEY = 'mj_sheetrocket_url';
+  let bag = [];
+
+  function showMessage(id, message) {
+    const el = $(id);
+    if (el) el.textContent = message;
+  }
+
+  let adminUnlocked = false;
+  const ADMIN_PASSWORD = '1234';
+
+  window.switchView = function (name) {
+    const target = $('view-' + name);
+    if (!target) return;
+    if (name === 'admin' && !adminUnlocked) {
+      const enteredPassword = window.prompt('Admin Panel password darj karein:');
+      if (enteredPassword === null) return;
+      if (enteredPassword !== ADMIN_PASSWORD) {
+        window.alert('Password galat hai. Admin Panel nahi khula.');
+        return;
+      }
+      adminUnlocked = true;
+    }
+    document.querySelectorAll('.view-panel').forEach((panel) => panel.classList.add('hidden'));
+    target.classList.remove('hidden');
+    document.querySelectorAll('[data-nav]').forEach((tab) => {
+      const active = tab.getAttribute('data-nav') === name;
+      tab.classList.toggle('text-light-primary', active);
+      tab.classList.toggle('border-b-2', active);
+      tab.classList.toggle('border-light-primary', active);
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  window.filterCatalog = function (cat) {
+    document.querySelectorAll('.cat-card').forEach((card) => {
+      card.classList.toggle('hidden', cat !== 'all' && card.getAttribute('data-cat') !== cat);
+    });
+  };
+
+  window.openBagDrawer = function () { $('bag-drawer')?.classList.remove('hidden'); };
+  window.closeBagDrawer = function () { $('bag-drawer')?.classList.add('hidden'); };
+  window.openAccountModal = function () { $('account-modal')?.classList.remove('hidden'); };
+  window.closeAccountModal = function () { $('account-modal')?.classList.add('hidden'); };
+  window.closeBillModal = function () { $('bill-modal')?.classList.add('hidden'); };
+
+  window.openBillModal = function (invoice, customer, phone, item, mrp, total) {
+    $('bill-inv-no').textContent = 'INVOICE #' + invoice;
+    $('bill-cust-name').textContent = customer;
+    $('bill-cust-phone').textContent = phone;
+    $('bill-item-name').textContent = item;
+    $('bill-item-mrp').textContent = 'MRP ' + money(mrp);
+    $('bill-item-total').textContent = money(total);
+    const message = `MJ Perfume & Attar Invoice ${invoice}%0ACustomer: ${customer}%0AItem: ${item}%0AMRP: ${money(mrp)}%0ATotal: ${money(total)}`;
+    $('bill-wa-send').href = 'https://wa.me/' + String(phone).replace(/\D/g, '') + '?text=' + encodeURIComponent(decodeURIComponent(message));
+    $('bill-sent-msg')?.classList.add('hidden');
+    $('bill-modal')?.classList.remove('hidden');
+  };
+
+  window.addToBag = function (name, price) {
+    bag.push({ name: String(name), price: Number(price) || 0 });
+    renderBag();
+    window.openBagDrawer();
+  };
+
+  function renderBag() {
+    const count = $('bag-count');
+    if (count) count.textContent = `Bag (${bag.length})`;
+    const items = $('bag-items');
+    if (items) {
+      items.replaceChildren();
+      bag.forEach((item) => {
+        const line = document.createElement('div');
+        line.className = 'flex justify-between border border-light-outline-variant p-3';
+        const name = document.createElement('span');
+        name.textContent = item.name;
+        const price = document.createElement('span');
+        price.className = 'tabular-nums';
+        price.textContent = money(item.price);
+        line.append(name, price);
+        items.appendChild(line);
+      });
+    }
+    const total = bag.reduce((sum, item) => sum + item.price, 0);
+    if ($('bag-total')) $('bag-total').textContent = money(total);
+    if ($('bag-wa-link')) {
+      const text = ['Assalamualaikum, MJ Perfume & Attar. My order:', ...bag.map(i => `${i.name} - ${money(i.price)}`), `Total: ${money(total)}`].join('\n');
+      $('bag-wa-link').href = 'https://wa.me/918940116947?text=' + encodeURIComponent(text);
+    }
+    const upiButton = Array.from(document.querySelectorAll('#bag-drawer button')).find(b => b.textContent.includes('Pay via UPI'));
+    if (upiButton) {
+      upiButton.onclick = function () {
+        if (!bag.length) { alert('Your bag is empty.'); return; }
+        const url = 'upi://pay?pa=mjperfumes@upi&pn=MJ%20Perfume%20%26%20Attar&am=' + total.toFixed(2) + '&cu=INR';
+        window.location.href = url;
+      };
+    }
+  }
+
+  const tbody = $('admin-product-rows');
+
+  function getProductsFromTable() {
+    if (!tbody) return [];
+    return Array.from(tbody.querySelectorAll('tr')).map((row) => {
+      const c = row.children;
+      return {
+        name: c[0]?.textContent.trim() || '',
+        volume: c[1]?.textContent.trim() || '',
+        mrp: Number((c[2]?.textContent || '').replace(/[^\d.]/g, '')) || 0,
+        price: Number((c[3]?.textContent || '').replace(/[^\d.]/g, '')) || 0,
+        stock: c[4]?.textContent.trim() || 'In Stock'
+      };
+    }).filter(p => p.name);
+  }
+
+  function saveProducts() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(getProductsFromTable())); } catch (e) {}
+    renderCatalog();
+  }
+
+  function createAdminRow(product) {
+    const row = document.createElement('tr');
+    row.className = 'border-b border-light-outline-variant';
+    [product.name, product.volume, money(product.mrp), money(product.price), product.stock || 'In Stock'].forEach((value, index) => {
+      const cell = document.createElement('td');
+      cell.className = index === 0 ? 'p-4 font-body text-title-md text-light-on-surface' : 'p-4 font-body text-body-md text-light-on-surface-variant';
+      if (index === 2) cell.classList.add('line-through');
+      if (index === 3) cell.className = 'p-4 font-body text-title-md text-light-primary tabular-nums';
+      cell.textContent = value;
+      row.appendChild(cell);
+    });
+    const actions = document.createElement('td');
+    actions.className = 'p-4 text-right space-x-2';
+    const update = document.createElement('button');
+    update.type = 'button'; update.textContent = 'Update';
+    update.className = 'border border-light-primary text-light-primary px-3 py-1.5 font-body text-label-md';
+    update.addEventListener('click', () => {
+      const old = Number((row.children[3].textContent || '').replace(/[^\d.]/g, '')) || 0;
+      const value = prompt('Naya offer price (₹) likhein:', String(old));
+      if (value === null) return;
+      if (!value.trim() || !Number.isFinite(Number(value)) || Number(value) < 0) { alert('Sahi price enter karein.'); return; }
+      row.children[3].textContent = money(Number(value));
+      saveProducts();
+    });
+    const del = document.createElement('button');
+    del.type = 'button'; del.textContent = 'Delete';
+    del.className = 'border border-light-error text-light-error px-3 py-1.5 font-body text-label-md';
+    del.addEventListener('click', () => {
+      if (confirm('Is product ko delete karein?')) { row.remove(); saveProducts(); }
+    });
+    actions.append(update, del);
+    row.appendChild(actions);
+    return row;
+  }
+
+  function renderCatalog() {
+    const grid = document.querySelector('#view-catalog .grid.grid-cols-1.md\\:grid-cols-3');
+    if (!grid || !tbody) return;
+    const products = getProductsFromTable();
+    grid.replaceChildren();
+    products.forEach((p) => {
+      const card = document.createElement('article');
+      const isAttar = /attar/i.test(p.volume);
+      card.className = 'cat-card h-full bg-light-surface-container-lowest border border-light-outline-variant flex flex-col justify-between';
+      card.setAttribute('data-cat', isAttar ? 'attar' : 'edp');
+      const imageWrap = document.createElement('div');
+      imageWrap.className = 'aspect-[3/4] bg-light-surface-container-low border-b border-light-outline-variant overflow-hidden flex items-center justify-center';
+      const image = document.createElement('div');
+      image.className = 'text-center p-6 font-headline text-headline-md text-light-primary';
+      image.textContent = 'MJ Perfume & Attar';
+      imageWrap.appendChild(image);
+      const body = document.createElement('div');
+      body.className = 'p-6 flex flex-col justify-between flex-1 gap-4';
+      const details = document.createElement('div');
+      const type = document.createElement('span');
+      type.className = 'font-body text-label-md text-light-secondary uppercase';
+      type.textContent = p.volume;
+      const name = document.createElement('h2');
+      name.className = 'font-title text-title-lg text-light-on-surface';
+      name.textContent = p.name;
+      details.append(type, name);
+      const footer = document.createElement('footer');
+      footer.className = 'pt-4 border-t border-light-outline-variant flex items-center justify-between gap-2';
+      const prices = document.createElement('div');
+      prices.className = 'flex flex-col';
+      const offer = document.createElement('span');
+      offer.className = 'font-body text-title-md text-light-primary tabular-nums';
+      offer.textContent = money(p.price);
+      const mrp = document.createElement('span');
+      mrp.className = 'font-body text-label-md text-light-on-surface-variant line-through tabular-nums';
+      mrp.textContent = 'MRP ' + money(p.mrp);
+      prices.append(offer, mrp);
+      const add = document.createElement('button');
+      add.type = 'button'; add.className = 'bg-light-primary text-light-on-primary px-4 py-2 font-body text-label-md';
+      add.textContent = 'Add to Bag';
+      add.addEventListener('click', () => window.addToBag(`${p.name} (${p.volume})`, p.price));
+      footer.append(prices, add);
+      body.append(details, footer);
+      card.append(imageWrap, body);
+      grid.appendChild(card);
+    });
+  }
+
+  function loadProducts() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+      if (Array.isArray(saved) && tbody) {
+        tbody.replaceChildren();
+        saved.forEach(p => tbody.appendChild(createAdminRow(p)));
+      } else if (tbody) {
+        // Bind the original seeded rows to reliable controls.
+        const initial = getProductsFromTable();
+        tbody.replaceChildren();
+        initial.forEach(p => tbody.appendChild(createAdminRow(p)));
+      }
+    } catch (e) {}
+    renderCatalog();
+  }
+
+  function exportCSV() {
+    const rows = [['Product Name', 'Type & Volume', 'MRP', 'Offer Price', 'Stock'], ...getProductsFromTable().map(p => [p.name, p.volume, p.mrp, p.price, p.stock])];
+    const csv = rows.map(row => row.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(',')).join('\r\n');
+    const blob = new Blob(['\uFEFF' + csv], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a'); a.href = url; a.download = 'mj-perfume-products.csv'; a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  }
+
+  async function syncSheet() {
+    const input = $('sheet-url-input');
+    const url = input?.value.trim();
+    if (!url) { showMessage('sync-status-msg', 'Sheetrocket API URL enter karein.'); return; }
+    try { localStorage.setItem(SHEET_URL_KEY, url); } catch (e) {}
+    showMessage('sync-status-msg', 'Sheetrocket se data read kiya ja raha hai…');
+    try {
+      const response = await fetch(url, { method: 'GET', cache: 'no-store' });
+      if (!response.ok) throw new Error('HTTP ' + response.status);
+      const data = await response.json();
+      const rows = Array.isArray(data) ? data : (data.products || data.rows || data.data || data.records);
+      if (!Array.isArray(rows)) {
+        showMessage('sync-status-msg', 'Connection mila, lekin response ka product format pehchana nahi gaya. Sheetrocket response format check karna hoga.');
+        return;
+      }
+      const mapped = rows.map(r => ({
+        name: String(r.name ?? r.product ?? r.product_name ?? r['Product Name'] ?? ''),
+        volume: String(r.volume ?? r.size ?? r.type ?? r['Type & Volume'] ?? ''),
+        mrp: Number(String(r.mrp ?? r.MRP ?? 0).replace(/[^\d.]/g, '')) || 0,
+        price: Number(String(r.price ?? r.offer_price ?? r['Offer Price'] ?? 0).replace(/[^\d.]/g, '')) || 0,
+        stock: String(r.stock ?? r.Stock ?? 'In Stock')
+      })).filter(p => p.name);
+      if (!mapped.length) {
+        showMessage('sync-status-msg', 'Sheet se response aaya, lekin product rows nahi mili. Column headings verify karein.');
+        return;
+      }
+      tbody.replaceChildren();
+      mapped.forEach(p => tbody.appendChild(createAdminRow(p)));
+      saveProducts();
+      showMessage('sync-status-msg', `${mapped.length} products Sheetrocket se read hue aur is browser mein update hue. Sheet mein write-back abhi configured nahi hai.`);
+      showMessage('last-sync-text', 'Last read: ' + new Date().toLocaleString('en-IN'));
+    } catch (error) {
+      showMessage('sync-status-msg', 'Sync/read fail hua: ' + error.message + '. Sheetrocket URL, public access aur CORS check karein.');
+    }
+  }
+
+  const MJ_AI_AGENT_NAMES = { sales: 'AI Sales Assistant', stock: 'AI Stock & Accounts Assistant', marketing: 'AI Marketing Assistant', manager: 'AI Business Manager' };
+  let mjSelectedAgent = 'sales';
+  function mjAiContext() {
+    return getProductsFromTable().map(p => ({name:p.name, volume:p.volume, mrp:p.mrp, price:p.price, stock:p.stock}));
+  }
+  function mjSetAiAnswer(message, isError=false) {
+    const out = $('mj-ai-answer'); if (!out) return;
+    out.textContent = message; out.classList.remove('hidden');
+    out.classList.toggle('text-red-700', !!isError);
+  }
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.mj-agent').forEach(btn => btn.addEventListener('click', () => {
+      mjSelectedAgent = btn.dataset.agent;
+      document.querySelectorAll('.mj-agent').forEach(b => { b.classList.remove('bg-light-primary','text-white'); b.classList.add('border-light-outline-variant'); });
+      btn.classList.add('bg-light-primary','text-white'); btn.classList.remove('border-light-outline-variant');
+      showMessage('mj-ai-status', MJ_AI_AGENT_NAMES[mjSelectedAgent] + ' selected');
+    }));
+    const endpointInput = $('mj-ai-endpoint');
+    try { if (endpointInput) endpointInput.value = localStorage.getItem('mj_ai_backend_url') || ''; } catch(e) {}
+    $('mj-ai-save')?.addEventListener('click', () => {
+      const url = endpointInput?.value.trim() || '';
+      if (url && !/^https:\/\//i.test(url)) { showMessage('mj-ai-status','Secure HTTPS backend URL enter karein.'); return; }
+      try { localStorage.setItem('mj_ai_backend_url', url); } catch(e) {}
+      showMessage('mj-ai-status', url ? 'Backend URL saved. Connection test karne ke liye assistant se task poochhein.' : 'AI backend URL cleared.');
+    });
+    $('mj-ai-run')?.addEventListener('click', async () => {
+      const prompt = $('mj-ai-prompt')?.value.trim();
+      if (!prompt) { showMessage('mj-ai-status','Pehle apna task likhein.'); return; }
+      let endpoint = ''; try { endpoint = localStorage.getItem('mj_ai_backend_url') || ''; } catch(e) {}
+      if (!endpoint) {
+        mjSetAiAnswer('AI abhi connect nahi hua hai. 4 assistants ka panel taiyar hai, lekin live AI jawab ke liye secure AI backend/API connection zaroori hai. API secret website mein rakhna safe nahi hai. Backend URL connect hone ke baad yahi assistant aapke product data ke saath kaam karega.');
+        showMessage('mj-ai-status','Live AI connection required'); return;
+      }
+      const run = $('mj-ai-run'); run.disabled = true; run.textContent = 'Working…';
+      showMessage('mj-ai-status', MJ_AI_AGENT_NAMES[mjSelectedAgent] + ' kaam kar raha hai…');
+      try {
+        const response = await fetch(endpoint, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({agent:mjSelectedAgent, agentName:MJ_AI_AGENT_NAMES[mjSelectedAgent], message:prompt, business:'MJ Perfume & Attar', whatsapp:'+918940116947', currency:'INR', products:mjAiContext()})});
+        if (!response.ok) throw new Error('Server response ' + response.status);
+        const data = await response.json();
+        const answer = data.reply || data.answer || data.message;
+        if (!answer) throw new Error('Backend response mein reply/answer field nahi mila.');
+        mjSetAiAnswer(String(answer)); showMessage('mj-ai-status','Reply received');
+      } catch (err) { mjSetAiAnswer('AI connection error: ' + err.message + '\nBackend URL aur server response check karein.', true); showMessage('mj-ai-status','Connection failed'); }
+      finally { run.disabled = false; run.textContent = 'Ask selected AI'; }
+    });
+  });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    const sheetInput = $('sheet-url-input');
+    try {
+      const savedUrl = localStorage.getItem(SHEET_URL_KEY);
+      if (savedUrl && sheetInput) sheetInput.value = savedUrl;
+    } catch (e) {}
+
+    $('open-bag-btn')?.addEventListener('click', window.openBagDrawer);
+    $('close-bill-btn')?.addEventListener('click', window.closeBillModal);
+    $('bill-email-send')?.addEventListener('click', function () {
+      const subject = encodeURIComponent('MJ Perfume & Attar ' + $('bill-inv-no').textContent);
+      const body = encodeURIComponent(`${$('bill-inv-no').textContent}\nCustomer: ${$('bill-cust-name').textContent}\nPhone: ${$('bill-cust-phone').textContent}\nItem: ${$('bill-item-name').textContent}\n${$('bill-item-mrp').textContent}\nTotal: ${$('bill-item-total').textContent}`);
+      window.location.href = 'mailto:?subject=' + subject + '&body=' + body;
+      $('bill-sent-msg')?.classList.remove('hidden');
+    });
+    $('add-product-form')?.addEventListener('submit', function (event) {
+      event.preventDefault();
+      const name = $('new-prod-name').value.trim();
+      const volume = $('new-prod-vol').value.trim();
+      const mrp = Number($('new-prod-mrp').value);
+      const price = Number($('new-prod-price').value);
+      if (!name || !volume || !Number.isFinite(mrp) || !Number.isFinite(price) || mrp <= 0 || price < 0) {
+        alert('Product name, volume aur valid prices enter karein.'); return;
+      }
+      tbody.prepend(createAdminRow({ name, volume, mrp, price, stock: 'In Stock' }));
+      saveProducts();
+      this.reset();
+      alert('Product add ho gaya. Catalog bhi update ho gaya.');
+    });
+    $('export-csv-btn')?.addEventListener('click', exportCSV);
+    $('sync-sheet-btn')?.addEventListener('click', syncSheet);
+    loadProducts();
+    renderBag();
+  });
+})();
+</script>
+<div class="hidden fixed inset-0 z-50 bg-light-on-surface/50 flex items-center justify-center p-4" id="bill-modal">
+<div class="w-full max-w-lg bg-light-surface border border-light-outline-variant p-8 flex flex-col gap-6">
+<div class="flex items-start justify-between border-b border-light-outline-variant pb-4">
+<div class="flex items-center gap-3">
+<img alt="MJ Crest" class="w-11 h-11 object-cover border border-light-outline-variant" src="https://lh3.googleusercontent.com/aida/ALJJyrAwEGtYWmx_cpRjKXW7l2qm29w6ERi63EewJWXOzTL6CDldqnNA0H-tUygjLe29go8L1l_y590c6xlAI7waH_8dpv3y0MAMMnop8v5HbXldzGi7erK4jAqn5NFSVOErDnnmQeqAHzdrxKWbIHur7P5Es-JgoaTaZsO4zHuPJxFUJwKNU0ddYbCGdss698kDtGVGmHka2n-3EI6X9N_NIe1k0FIpq2Pqly5S9Dfwouzz-TPst_54"/>
+<div class="flex flex-col">
+<span class="font-title text-title-lg text-light-on-surface">MJ Perfume &amp; Attar</span>
+<span class="font-body text-label-md text-light-secondary tabular-nums" id="bill-inv-no">INVOICE #MJ-INV-1042</span>
+</div>
+</div>
+<button aria-label="Close bill preview" class="w-9 h-9 inline-flex items-center justify-center border border-light-outline-variant hover:border-light-primary" id="close-bill-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">close</span>
+</button>
+</div>
+<div class="flex flex-col gap-2 bg-light-surface-container-low border border-light-outline-variant p-4">
+<span class="font-body text-label-md text-light-on-surface-variant uppercase">Billed To</span>
+<span class="font-body text-title-md text-light-on-surface" id="bill-cust-name">Imran Sheikh</span>
+<span class="font-body text-body-md text-light-on-surface-variant tabular-nums" id="bill-cust-phone">+91 98201 44120</span>
+</div>
+<div class="border border-light-outline-variant p-4 flex flex-col gap-3">
+<div class="flex items-center justify-between border-b border-light-outline-variant pb-2">
+<span class="font-body text-body-md text-light-on-surface" id="bill-item-name">Royal Assam Oud (12 ml)</span>
+<span class="font-body text-body-md text-light-on-surface-variant line-through tabular-nums" id="bill-item-mrp">MRP ₹2,400</span>
+</div>
+<div class="flex items-center justify-between">
+<span class="font-body text-title-md text-light-on-surface">Offer Total (Incl. GST)</span>
+<span class="font-headline text-headline-md text-light-primary tabular-nums" id="bill-item-total">₹1,850</span>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+<a class="inline-flex items-center justify-center gap-2 bg-light-primary text-light-on-primary px-4 py-3 font-body text-label-md hover:bg-light-primary-container" href="https://wa.me/918940116947" id="bill-wa-send" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">chat</span>
+<span>Send Bill PDF on WhatsApp</span>
+</a>
+<button class="inline-flex items-center justify-center gap-2 border border-light-primary text-light-primary px-4 py-3 font-body text-label-md hover:bg-light-surface-container-low" id="bill-email-send" type="button">
+<span aria-hidden="true" class="material-symbols-outlined text-[18px]">mail</span>
+<span>Email Bill PDF</span>
+</button>
+</div>
+<span class="hidden font-body text-label-md text-light-primary" id="bill-sent-msg">Bill PDF dispatched to customer!</span>
+</div>
+</div>
+
+
+</body></html>
